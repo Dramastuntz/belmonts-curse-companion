@@ -16,20 +16,36 @@ A second-screen companion for **Castlevania: Belmont's Curse** on dual-screen An
 
 ## Requirements
 
-- Peanuts Native or Eden Duo
-- Your own copy of the game with update **1.1.4**. Other versions will not load it
-- Build kit 1.3.0 (Settings > App > Build kits). Its authors mark 1.1.4 as experimental (Peanut Native)
+- Your own copy of the game with update **1.1.4**. The companion won't load on other versions
+- One of these emulators:
+  - **Eden Duo** 1.3.2 or newer
+  - **Peanuts Native** 0.2.3 with build kit 1.3.0. The kit's authors mark 1.1.4 as experimental
 
 ## Install
 
-1. Back up your save.
-2. Download the `.dsmod.zip` from the **Releases** page. Don't rename or unzip it.
-3. Update the build kit and rebuild the game with update 1.1.4.
-4. Close the game, then go to Companions > Import a file and pick the zip.
+Back up your save first. Then download the `.dsmod.zip` from the [Releases page](https://github.com/Dramastuntz/belmonts-curse-companion/releases). Don't rename or unzip it.
+
+### Eden Duo
+
+1. Update the game to 1.1.4.
+2. Long-press the game, open **Add-ons** and tap **Install**.
+3. Under **Content type**, choose **Dual screen mods**, tap **OK**, then select the zip.
+4. Launch the game and load your save. The companion appears once gameplay starts.
+
+### Peanuts Native
+
+1. Go to **Settings > App > Build kits** and update to kit 1.3.0.
+2. Rebuild the game with update 1.1.4.
+3. Close the game, then go to **Companions > Import a file** and select the zip.
+4. Launch the game and load your save.
+
+The art may take a few seconds to appear the first time.
+
+If you have the older 1.1.0 companion installed, this one uses the same title ID, so keep only one of them active.
 
 ## Known limits
 
-- Confirmed running on an AYN Thor. Other devices are untested.
+- Confirmed running in Eden Duo and Peanuts Native on an AYN Thor. Other devices are untested.
 - Pins and gear changes use the game's own functions and are saved with your game, so treat them as experimental.
 - Relics that cap your usable health or mana may not be reflected in the numbers.
 
