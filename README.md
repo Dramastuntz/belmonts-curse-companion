@@ -16,9 +16,9 @@ A second-screen companion for **Castlevania: Belmont's Curse** on dual-screen An
 
 ## Requirements
 
-- Peanuts Native 0.2.3
+- Peanuts Native or Eden Duo
 - Your own copy of the game with update **1.1.4**. Other versions will not load it
-- Build kit 1.3.0 (Settings > App > Build kits). Its authors mark 1.1.4 as experimental
+- Build kit 1.3.0 (Settings > App > Build kits). Its authors mark 1.1.4 as experimental (Peanut Native)
 
 ## Install
 
